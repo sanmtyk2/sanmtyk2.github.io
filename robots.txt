@@ -1,0 +1,12 @@
+# Search engines stay out. Only messenger/SNS link-preview bots may read the page (noindex still applies).
+User-agent: kakaotalk-scrap
+User-agent: facebookexternalhit
+User-agent: Slackbot-LinkExpanding
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: TelegramBot
+User-agent: Discordbot
+Allow: /
+
+User-agent: *
+Disallow: /
